@@ -1,0 +1,49 @@
+﻿<?xml version="1.0"?>
+<!-- <!DOCTYPE Chapters SYSTEM "matroskachapters.dtd"> -->
+<Chapters>
+  <EditionEntry>
+    <EditionUID>269032184962410102</EditionUID>
+    <ChapterAtom>
+      <ChapterTimeStart>00:00:00.000000000</ChapterTimeStart>
+      <ChapterDisplay>
+        <ChapterString>Prologue</ChapterString>
+        <ChapterLanguage>eng</ChapterLanguage>
+        <ChapLanguageIETF>en</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>Prolog</ChapterString>
+        <ChapterLanguage>ind</ChapterLanguage>
+        <ChapLanguageIETF>id</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterUID>3162069608944304299</ChapterUID>
+    </ChapterAtom>
+    <ChapterAtom>
+      <ChapterTimeStart>00:00:20.000000000</ChapterTimeStart>
+      <ChapterDisplay>
+        <ChapterString>Episode</ChapterString>
+        <ChapterLanguage>eng</ChapterLanguage>
+        <ChapLanguageIETF>en</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>Episode</ChapterString>
+        <ChapterLanguage>ind</ChapterLanguage>
+        <ChapLanguageIETF>id</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterUID>5733572621802953811</ChapterUID>
+    </ChapterAtom>
+    <ChapterAtom>
+      <ChapterTimeStart>00:01:15.000000000</ChapterTimeStart>
+      <ChapterDisplay>
+        <ChapterString>Ending: "グッドらっこー" by アニラ (CV: 森嶋秀太) &amp; ココラ (CV: 仲村宗悟)</ChapterString>
+        <ChapterLanguage>eng</ChapterLanguage>
+        <ChapLanguageIETF>en</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterDisplay>
+        <ChapterString>Penutup: "グッドらっこー" oleh アニラ (CV: 森嶋秀太) &amp; ココラ (CV: 仲村宗悟)</ChapterString>
+        <ChapterLanguage>ind</ChapterLanguage>
+        <ChapLanguageIETF>id</ChapLanguageIETF>
+      </ChapterDisplay>
+      <ChapterUID>10800567484366934823</ChapterUID>
+    </ChapterAtom>
+  </EditionEntry>
+</Chapters>
