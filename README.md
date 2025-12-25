@@ -18,4 +18,5 @@ Please head to [geckyzz.my.id/terms](https://geckyzz.my.id/terms) for detailed i
 
 ## Licensing
 
-This work is licensed under [CC BY-NC-SA 4.0](LICENSE)
+This work is licensed under [CC BY-NC-SA 4.0](LICENSE) EXCLUDING processing script as it
+licensed under Unlicensed Public License.
