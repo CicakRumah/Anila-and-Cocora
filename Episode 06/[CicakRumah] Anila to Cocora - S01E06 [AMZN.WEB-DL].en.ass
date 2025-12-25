@@ -12,7 +12,7 @@ YCbCr Matrix: None
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: main,Ubuntu,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,0
-Style: prologue,STIX,24,&H00000000,&H000000FF,&H00F7FBF7,&H00FFFFFF,-1,-1,0,0,100,100,0,0,1,3,0,2,10,10,10,1
+Style: prologue,STIX Two Text,24,&H00000000,&H000000FF,&H00F7FBF7,&H00FFFFFF,-1,-1,0,0,100,100,0,0,1,3,0,2,10,10,10,1
 Style: italics,Ubuntu,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
 Style: credits,Ubuntu,10,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.7,0.7,7,15,15,15,0
 

@@ -12,10 +12,10 @@ YCbCr Matrix: TV.709
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: main,Ubuntu,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,0
-Style: prologue,STIX,24,&H00000000,&H000000FF,&H00F7FBF7,&H00FFFFFF,-1,-1,0,0,100,100,0,0,1,3,0,2,10,10,10,1
+Style: prologue,STIX Two Text,24,&H00000000,&H000000FF,&H00F7FBF7,&H00FFFFFF,-1,-1,0,0,100,100,0,0,1,3,0,2,10,10,10,1
 Style: italics,Ubuntu,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
-Style: newcredits,Ubuntu,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.5,0.5,7,10,10,10,0
 Style: signtext,Ubuntu,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: credits,Ubuntu,10,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.7,0.7,7,15,15,15,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -23,9 +23,11 @@ Dialogue: 0,0:00:00.48,0:00:03.49,prologue,ANILA,0,0,0,,{\bord2\blur2}Ini adalah
 Dialogue: 0,0:00:03.79,0:00:07.49,prologue,ANILA,0,0,0,,{\fs30\blur2\an7\pos(195,33)}40 tahun setelah kepopulerannya,\Nhanya tersisa dua ekor\Nsaja.
 Dialogue: 0,0:00:03.79,0:00:07.49,italics,,0,0,0,,{\fs15\shad0.5\bord1.6\an3}NB: {\i0}"Kepopuleran"{\i1} merujuk pada\Nmasa di mana berang-berang laut {\i0}trending{\i1}\Ndi Jepang pada 1980-an. Lihat: {\i0\fnA-OTF Shin Go Pro\b0}ラッコブーム{\i1\fn} (Rakko boom).
 Dialogue: 0,0:00:07.79,0:00:10.76,prologue,ANILA,0,0,0,,{\fs28\an7\blur2\pos(162,33)}Berbekal dengan senyuman\Nceria dan bakat\Nmemecahkan kerang,
-Dialogue: 0,0:00:10.90,0:00:15.00,prologue,ANILA,0,0,0,,{\fs30\an3\blur2\pos(570,320)}kakak beradik itu berharap\Ndapat mengembalikan masa itu.
+Dialogue: 0,0:00:11.00,0:00:15.00,prologue,ANILA,0,0,0,,{\fs30\an3\blur2\pos(570,320)}kakak beradik itu berharap\Ndapat mengembalikan masa itu.
 Dialogue: 0,0:00:13.30,0:00:15.00,prologue,ANILA,0,0,0,,{\fs30\an1\blur2\pos(65,260)}Mereka dikenal\Nsebagai…
 Dialogue: 0,0:00:16.75,0:00:18.76,main,ANILA & COCORA,0,0,0,,Anila dan Cocora!
+Dialogue: 0,0:01:15.06,0:01:21.70,credits,,0,0,0,,{\b1}TL\NTM\NTS\NMX-QC
+Dialogue: 1,0:01:15.06,0:01:21.70,credits,,0,0,0,,{\pos(50,15)}: geckyzz\N: geckyzz\N: geckyzz\N: geckyzz
 Dialogue: 0,0:00:21.05,0:00:23.35,main,COCORA,0,0,0,,Anila, itu apaan?
 Dialogue: 0,0:00:23.58,0:00:24.55,main,ANILA,0,0,0,,Ini sabuk.
 Dialogue: 0,0:00:24.85,0:00:28.77,main,COCORA,0,0,0,,Sabuk? Berarti untuk bela diri, ya?
@@ -46,5 +48,3 @@ Dialogue: 0,0:00:55.36,0:00:59.25,main,COCORA,0,0,0,,Iya juga… Aku bisa ngeras
 Dialogue: 0,0:00:59.25,0:01:01.26,main,COCORA,0,0,0,,insting liar aku…
 Dialogue: 0,0:01:04.55,0:01:08.44,italics,COCORA,0,0,0,,{\fad(0,2300)}Hoam—
 Dialogue: 0,0:01:11.72,0:01:14.06,italics,ANILA,0,0,0,,Semoga berangtung…
-Dialogue: 0,0:01:15.06,0:01:21.70,newcredits,,0,0,0,,{\b1}TL\NTM\NTS\NMX-QC
-Dialogue: 1,0:01:15.06,0:01:21.70,newcredits,,55,0,0,,: geckyzz\N: geckyzz\N: geckyzz\N: geckyzz
